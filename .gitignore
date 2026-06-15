@@ -26,3 +26,4 @@ pruning_env_5/
 credentials.json
 config/wildbench_prod_env_*
 cmd.sh
+cache
